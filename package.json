@@ -1,0 +1,1 @@
+{ "name": "pipeline", "version": "1.0.0", "description": "CI pipeline runner: config parser, dependency graph with cycle detection, parallel job scheduling on a virtual clock and a timeline view.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8790" }, "license": "MIT" }
